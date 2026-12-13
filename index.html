@@ -17,8 +17,11 @@
     <link rel="modulepreload" crossorigin href="/teachers-pet/assets/vendor-utils-idSrD3ku.js">
     <link rel="modulepreload" crossorigin href="/teachers-pet/assets/vendor-ai-DlT_pbP0.js">
     <link rel="stylesheet" crossorigin href="/teachers-pet/assets/index-p-HiPMbZ.css">
-  </head>
+    <link rel="manifest" href="./manifest.webmanifest" />
+  <meta name="theme-color" content="#2563eb" />
+</head>
   <body>
     <div id="root"></div>
-  </body>
+  <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));}</script>
+</body>
 </html>
